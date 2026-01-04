@@ -1,0 +1,7 @@
+operations                                                                    description
+barplots(data,seperator,x,y)                                         generate multiple horizontal bar graphs from a dataframe(data), each seperated by 
+                                                                     a column(seperator) in the dataframe; height and categories of bars are supplied by 
+																	 two columns(x and y, respectively)
+																	 
+linereg(x,y)                                                         draw a simple linear regression line with respective to two 1-d arrays x and y. 
+                                                                     A scatterplot is also drawn underneath.
